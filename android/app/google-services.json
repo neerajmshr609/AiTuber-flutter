@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "77986096705",
+    "project_id": "ai-impulse-app-main",
+    "storage_bucket": "ai-impulse-app-main.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:77986096705:android:1709b450f4e19c2cb588c0",
+        "android_client_info": {
+          "package_name": "com.aiimpluse.product.ivyInfluencer"
+        }
+      },
+
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-M2U_W0Q4zloVzSf92fZYp6d75Slpsi0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

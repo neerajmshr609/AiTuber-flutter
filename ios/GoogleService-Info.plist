@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>77986096705-uqkd40rqnl8bft1vrsa2c5a6lmntbtja.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.77986096705-uqkd40rqnl8bft1vrsa2c5a6lmntbtja</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>77986096705-n0av0r9o2ueovfc8a2lr90be8mnvipb3.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBJ24bdCXGUyfR5KKG7W0Vitq_p-kVnMYw</string>
+	<key>GCM_SENDER_ID</key>
+	<string>77986096705</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.aiimpluse.product.ivyInfluencer</string>
+	<key>PROJECT_ID</key>
+	<string>ai-impulse-app-main</string>
+	<key>STORAGE_BUCKET</key>
+	<string>ai-impulse-app-main.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:77986096705:ios:5029ed470777c8bcb588c0</string>
+</dict>
+</plist>

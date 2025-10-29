@@ -1,0 +1,25 @@
+name: service_setting
+description: A starting point for Dart libraries or applications.
+version: 1.0.0
+publish_to: none
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: '>=2.19.6 <3.0.0'
+
+dependencies:
+  service_base:
+    path: ../service_base
+  models:
+    path: ../models
+  cloud_firestore: ^4.6.0
+  google_sign_in: ^6.1.5
+  flutter_login_facebook: ^1.8.0
+  twitter_login: ^4.4.0
+  flutter_line_sdk: ^2.3.5
+
+dev_dependencies:
+  lints: ^2.0.0
+  test: ^1.21.0
+  json_serializable: ^6.6.1
+  build_runner: ^2.3.3

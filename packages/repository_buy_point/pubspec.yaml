@@ -1,0 +1,20 @@
+name: repository_buy_point
+description: A starting point for Dart libraries or applications.
+version: 1.0.0
+publish_to: none
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: '>=2.19.6 <3.0.0'
+
+dependencies:
+  service_buy_point:
+    path: ../service_buy_point
+  service_payment:
+    path: ../service_payment
+  models:
+    path: ../models
+
+dev_dependencies:
+  lints: ^2.0.0
+  test: ^1.21.0

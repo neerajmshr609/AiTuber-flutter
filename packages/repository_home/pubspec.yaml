@@ -1,0 +1,23 @@
+name: repository_home
+description: A starting point for Dart libraries or applications.
+version: 1.0.0
+publish_to: none
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: '>=2.19.6 <3.0.0'
+
+dependencies:
+  service_home:
+    path: ../service_home
+  service_idol:
+    path: ../service_idol
+  service_livestream:
+    path: ../service_livestream
+  models:
+    path: ../models
+  cloud_firestore: ^4.14.0
+
+dev_dependencies:
+  lints: ^2.0.0
+  test: ^1.21.0
